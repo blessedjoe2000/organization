@@ -12,20 +12,20 @@ export default function FlashAlert() {
         Organization Houston: preserving culture, promoting unity, and
         celebrating freedom.
       </p> */}
-      {/* <p className="scrolling-text">
+      <p className="scrolling-text">
         The United Esan Organization extends warm wishes to you and your family
         for a joyous and memorable Christmas celebration. May this season be
         filled with love, peace, and togetherness. As we welcome the New Year,
         we wish you good health, renewed hope, and abundant prosperity in all
         your endeavors. May the year ahead bring continued blessings and success
         to you and your loved ones. Iselogbe!
-      </p> */}
-      <p className="scrolling-text">
+      </p>
+      {/* <p className="scrolling-text">
         The United Esan Organization (UEO) will be holding it&apos;s End of Year
         / Christmas party on December 18, 2026. Venue: All Saints Anglican
         Church Hall, 13403 Renn Rd, Houston, TX 77083. Time: 7pm. For more
         information: Call UEO PRO - 346-673-6644.
-      </p>
+      </p> */}
     </div>
   );
 }
