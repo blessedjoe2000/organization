@@ -47,7 +47,7 @@ function PopUpImage() {
             </button>
 
             <Image
-              src="https://76yw7v2l2z.ufs.sh/f/6tuizpJQbuhiCPgBanWaHwke5hxVdFvnTNQgGYL86AM9RXBD"
+              src="https://76yw7v2l2z.ufs.sh/f/6tuizpJQbuhi0MXpFyU3rpUa16BG7f4R2jxJCAliyQguTYbW"
               alt="Popup"
               width={700}
               height={900}
